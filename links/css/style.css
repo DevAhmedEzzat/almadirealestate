@@ -157,6 +157,7 @@ nav ul li a:hover {
 .hero {
     background: linear-gradient(135deg, #0b3d91 0%, #0b3d91 50%, #0b3d91 100%);
     min-height: 100vh;
+    background-image: url('../media/photo/heroBack.png');
     background-size: cover;               
     background-position: center;         
     background-repeat: no-repeat;     
@@ -303,6 +304,7 @@ nav ul li a:hover {
     
 /* About Section */
 .about {
+    background-image: url('../media/photo/backAbout.png');
     background-size: cover;               
     background-position: center;         
     background-repeat: no-repeat;     
@@ -363,6 +365,7 @@ nav ul li a:hover {
 
 .contact-info-section {
     gap: 1rem;
+    background-image: url('../media/photo/backAbout.png');
     background-size: cover;               
     background-position: center;         
     background-repeat: no-repeat;     
@@ -393,7 +396,7 @@ nav ul li a:hover {
 
 /* Footer */
 footer {
-    background: var(--primary);
+    background-image: url('../media/photo/backAbout.png');
     background-size: cover;               
     background-position: center;         
     background-repeat: no-repeat;     
