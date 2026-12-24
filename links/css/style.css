@@ -157,7 +157,7 @@ nav ul li a:hover {
 .hero {
     background: linear-gradient(135deg, #0b3d91 0%, #0b3d91 50%, #0b3d91 100%);
     min-height: 100vh;
-    background-image: url('../photo/heroBack.png');
+    background-image: url('../photo/backHero.png');
     background-size: cover;               
     background-position: center;         
     background-repeat: no-repeat;     
