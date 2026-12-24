@@ -403,6 +403,13 @@ footer {
     font-weight: 500;
     padding: 4rem 0 2rem;
     direction: ltr !important;
+    border-top: 1px solid var(--accent);
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  display: flex;
+  position: relative;
 }
 
 .footer-container {
