@@ -616,4 +616,32 @@ footer {
     .hamburger {
         display: block;
     }
+
+    .hero {
+    background-size: 100% 100%;               
+    background-position: center;         
+    background-repeat: no-repeat;    
+    padding: 0 1rem 3rem;
+  }
+
+  .about {
+    background-size: 100% 100%;               
+    background-position: center;         
+    background-repeat: no-repeat;    
+    padding: 0 1rem 3rem;
+  }
+
+  .contact-form-container {
+    background-size: 100% 100%;               
+    background-position: center;         
+    background-repeat: no-repeat;    
+    padding: 0 1rem 3rem;
+  }
+
+  footer {
+    background-size: 100% 100%;               
+    background-position: center;         
+    background-repeat: no-repeat;    
+    padding: 0 1rem 3rem;
+  }
 }
