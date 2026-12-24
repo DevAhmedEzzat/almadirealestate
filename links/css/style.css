@@ -309,7 +309,6 @@ nav ul li a:hover {
     background-position: center;         
     background-repeat: no-repeat;     
     padding: 100px 0;
-    background: var(--primary);
 }
 
 .about-content {
@@ -358,17 +357,16 @@ nav ul li a:hover {
 
 /* Contact Form */
 .contact-form-container {
-    background: var(--primary);
+    background-image: url('../photo/backAbout.png');
+    background-size: cover;               
+    background-position: center;         
+    background-repeat: no-repeat;
     border-radius: 15px;
     direction: ltr !important;
 }
 
 .contact-info-section {
     gap: 1rem;
-    background-image: url('../photo/backAbout.png');
-    background-size: cover;               
-    background-position: center;         
-    background-repeat: no-repeat;     
     color:var(--light);
     font-weight: 500;
     padding: 1.1rem;
